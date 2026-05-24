@@ -1,6 +1,6 @@
 # 🌐 Personal Portfolio
 
-Projeto desenvolvido como parte da certificação de **Responsive Web Design** do [freeCodeCamp](https://www.freecodecamp.org?utm_source=chatgpt.com).
+Projeto desenvolvido como parte da certificação de **Responsive Web Design** do [freeCodeCamp](https://www.freecodecamp.org).
 
 Este portfólio reúne alguns dos meus projetos front-end e foi criado com foco em **HTML semântico**, **CSS responsivo**, organização de layout com **Flexbox/Grid** e boas práticas de desenvolvimento web.
 
@@ -42,14 +42,14 @@ O site apresenta:
 
 Projeto desenvolvido a partir do desafio:
 
-* [Responsive Web Design Certification](https://www.freecodecamp.org/certification/anaclarissi/responsive-web-design-v9?utm_source=chatgpt.com)
-* [Curso Responsive Web Design (freeCodeCamp)](https://www.freecodecamp.org/learn/responsive-web-design-v9/?utm_source=chatgpt.com)
+* [Responsive Web Design Certification](https://www.freecodecamp.org/certification/anaclarissi/responsive-web-design-v9)
+* [Curso Responsive Web Design (freeCodeCamp)](https://www.freecodecamp.org/learn/responsive-web-design-v9)
 
 ---
 
 # 👤 Meu Perfil no freeCodeCamp
 
-* [Perfil freeCodeCamp - Ana Clarissi](https://www.freecodecamp.org/anaclarissi?utm_source=chatgpt.com)
+* [Perfil freeCodeCamp - Ana Clarissi](https://www.freecodecamp.org/anaclarissi)
 
 ---
 
